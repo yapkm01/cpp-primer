@@ -23,6 +23,8 @@ $(BUILD)/%.o: %.cc $(DEPS)
 	-$(CXX) -c -o $@ $< $(CXXFLAG) -I$(DEPS)
 	-$(CXX) -o $(patsubst %.o,%,$@) $@ $(CXXFLAG) -I$(DEPS)
 
+-include $(DEP)
+
 .PHONY: directories all clean
 
 clean:

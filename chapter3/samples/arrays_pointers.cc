@@ -113,6 +113,8 @@ int main() {
 	}
 	*/
 
+	// reference section
+	
 	cout << "**** test 9 ****" << endl;
 
 	for (auto& row : arr1) {
@@ -121,32 +123,21 @@ int main() {
 		cout << endl;
 	}
 
-	// reference section
-
 	cout << "**** test 10 ****" << endl;
-
-	for (auto p = begin(arr1); p != end(arr1); ++ p) {
-		for (auto q = begin(*p); q != end(*p); ++ q)
-			cout << *q << " ";
-		cout << endl;
-	}
-
-	cout << "**** test 11 ****" << endl;
-
-	for (auto& row : arr1) {
-		for (auto col: row) {
-			cout << col << " ";
-		}
-		cout << endl;
-	}
-
-	cout << "**** test 12 ****" << endl;
 
 	for (auto& row : arr1) {
 		for (auto& col: row) {
 			col = col * 2;
 			cout << col << " ";
 		}
+		cout << endl;
+	}
+
+	cout << "**** test 11 ****" << endl;
+
+	for (auto p = begin(arr1); p != end(arr1); ++ p) {
+		for (auto q = begin(*p); q != end(*p); ++ q)
+			cout << *q << " ";
 		cout << endl;
 	}
 

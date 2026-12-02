@@ -8,7 +8,7 @@ using namespace std;
 auto add(int x, double y) -> common_type_t<decltype(x), decltype(y)>;
 
 int main() {
-	extern int xyz;// xyz is an extern int from extern.cpp
+	extern int xyz;// xyz is an extern int from extern.cc
 	cout << "xyz = " << xyz << endl;
 	cout << "abc = " << abc << endl; // abc is an extern int from extern.h
 	cout << "xyz_const = " << xyz_const << endl;  // xyz_const is an extern const int from extern.h
